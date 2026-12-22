@@ -1,0 +1,23 @@
+# Konfigurasi & runtime lokal proyek
+config/local.php
+.runtime/
+
+# Cache Python (folder tests)
+__pycache__/
+*.py[cod]
+
+# File sensitif & environment
+.env
+.env.*
+
+# Database & log lokal
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

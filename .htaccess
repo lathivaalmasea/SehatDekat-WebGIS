@@ -1,0 +1,10 @@
+AddType text/javascript .mjs
+AddType application/geo+json .geojson
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:config|includes|database|scripts|tests|\.runtime)(?:/|$) - [R=404,L,NC]
+</IfModule>
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
