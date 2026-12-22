@@ -6,9 +6,36 @@
 
 > **Status:** Proyek akhir mata kuliah *Location-Based Service dan Geospatial Intelligence* (wilayah penelitian awal: Kota Yogyakarta, DIY). Seluruh fitur utama—dashboard, peta, LBS, detail, analisis aksesibilitas, persebaran, dan administrasi—sudah tersedia. *Library* frontend disertakan secara lokal di dalam proyek, sedangkan *basemap* OpenStreetMap dan petunjuk arah memerlukan koneksi internet.
 
+## Tampilan Aplikasi
+
+### Dashboard
+
+<p align="center">
+  <img src="screenshots/dashboard.png" alt="Dashboard SehatDekat" width="680" />
+</p>
+
+| Peta Fasilitas | Fasilitas Terdekat |
+| :---: | :---: |
+| ![Peta Fasilitas](screenshots/peta-fasilitas.png) | ![Fasilitas Terdekat](screenshots/fasilitas-terdekat.png) |
+
+| Analisis Aksesibilitas | Persebaran Wilayah |
+| :---: | :---: |
+| ![Analisis Aksesibilitas](screenshots/analisis-aksesibilitas.png) | ![Persebaran Wilayah](screenshots/persebaran-wilayah.png) |
+
+<details>
+<summary><b>Lihat tampilan halaman Administrator (CRUD inventaris)</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="screenshots/admin.png" alt="Halaman Administrator SehatDekat" width="750" />
+</p>
+
+</details>
+
 ## Tentang Proyek
 
-**SehatDekat** menggabungkan pencarian fasilitas kesehatan berbasis lokasi dengan analisis spasial persebaran wilayah dan cakupan radius geografis. Setelah impor *snapshot* data awal, aplikasi memuat **155 fasilitas kesehatan**, **3 kategori awal**, dan **14 kemantren** di Kota Yogyakarta.
+**SehatDekat** menggabungkan pencarian fasilitas kesehatan berbasis lokasi dengan analisis spasial persebaran wilayah dan cakupan radius geografis. Setelah impor *snapshot* data awal, aplikasi memuat **155 fasilitas kesehatan** (12 Rumah Sakit, 18 Puskesmas, dan 125 Klinik) dalam **3 kategori awal** di **14 kemantren** Kota Yogyakarta.
 
 **Teknologi utama:** **PHP 8.2 (PDO)**, **MariaDB / MySQL**, **Bootstrap 5**, **Leaflet**, **OpenStreetMap**, **Turf.js** (Web Worker), dan **Chart.js**.
 
@@ -75,6 +102,7 @@ Masuk melalui menu **Administrator** untuk menambah, mengubah (**Ubah**), atau m
 | `assets/js/`, `assets/css/`, `assets/vendor/` | Peta, LBS, analisis spasial, visualisasi, desain, dan dependensi beserta lisensinya. |
 | `database/`, `config/`, `data/`, `scripts/` | Skema SQL, konfigurasi, *snapshot* data, serta utilitas impor dan admin. |
 | `tests/`, `docs/` | Pengujian reproduksibel serta dokumentasi sumber dan skenario uji. |
+| `screenshots/` | Tangkapan layar antarmuka, hasil analisis spasial, dan halaman administrator. |
 
 Kode wilayah unik, atribut kota, serta relasi basis data mendukung penambahan wilayah baru. Perluasan ke seluruh DIY memerlukan impor poligon dan fasilitas tambahan, pemilihan cakupan analisis, serta penyesuaian label dan posisi awal peta.
 
